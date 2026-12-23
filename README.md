@@ -1,26 +1,21 @@
-# Syed Wasi Shah
+[![Syed Wasi Shah · Creative technologist and designer in Hong Kong](art/harbour.svg)](https://wasi-shah.vercel.app/)
 
-I’m a creative technologist and designer in Hong Kong. I edit Cantonese podcasts, photograph events and build tools for the work I do every day.
+I’m **Syed Wasi Shah**. I edit Cantonese podcasts, photograph Hong Kong and build tools to save time in the editing room.
 
-[Portfolio](https://wasi-shah.vercel.app/) · [Films and motion graphics](https://wasi-shah.vercel.app/#studio-films) · [Photography](https://wasi-shah.vercel.app/#studio-photos)
+<a href="https://github.com/sawaruto123/orbit-portfolio-template"><img width="49%" src="art/orbit.svg" alt="Orbit · Free Three.js portfolio template"></a>
+<a href="https://github.com/sawaruto123/face-overlay"><img width="49%" src="art/face.svg" alt="Face Overlay · Track expressions for OBS"></a>
 
-## Tools you can try
+<a href="https://sawaruto123.github.io/class-ledger-template/"><img width="49%" src="art/ledger.svg" alt="Class Ledger · Try the tuition tracker"></a>
+<a href="https://wasi-shah.vercel.app/work/ot-730/"><img width="49%" src="art/captions.svg" alt="OT 730 · Watch a captioned short"></a>
 
-### [Face Overlay](https://github.com/sawaruto123/face-overlay)
+[Portfolio](https://wasi-shah.vercel.app/)　·　[Film & motion](https://wasi-shah.vercel.app/#studio-films)　·　[Photography](https://wasi-shah.vercel.app/#studio-photos)
 
-I wanted custom artwork to follow my expressions on stream. Face Overlay uses MediaPipe to track my face and displays the artwork in a floating Electron window that OBS can capture.
+<details>
+<summary>What’s behind each project?</summary>
 
-[Source and setup](https://github.com/sawaruto123/face-overlay#readme)
+- **[Orbit](https://github.com/sawaruto123/orbit-portfolio-template)** · I turned my old 3D portfolio into a free template. Five rooms, a black hole and no database to set up.
+- **[Face Overlay](https://github.com/sawaruto123/face-overlay)** · MediaPipe tracks my expressions and switches the artwork in a window I can capture in OBS.
+- **[Class Ledger](https://github.com/sawaruto123/class-ledger-template)** · A JavaScript template for tracking lessons, tuition and teacher pay. [Try it with fictional records](https://sawaruto123.github.io/class-ledger-template/).
+- **[OT 730](https://wasi-shah.vercel.app/work/ot-730/)** · I kept correcting the same caption twice, so I built an editor that exports two SRT files. One keeps the speaker labels for editing. The other drops them for YouTube.
 
-### [Class Ledger](https://sawaruto123.github.io/class-ledger-template/)
-
-What happens to a teacher’s pay when two students share a lesson? Log a class, record a partial payment and compare the balances. This JavaScript template uses fictional records and resets on reload.
-
-[Open the demo](https://sawaruto123.github.io/class-ledger-template/) · [Source and walkthrough](https://github.com/sawaruto123/class-ledger-template#readme)
-
-## On my editing desk
-
-I edit a Cantonese podcast called OT 730. I kept fixing the same subtitle twice, so I built an editor that exports two SRT files from one timeline. One keeps the speaker labels for editing. The other drops them for YouTube.
-
-[Watch the captioned short](https://wasi-shah.vercel.app/work/ot-730/)
-
+</details>
