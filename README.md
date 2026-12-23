@@ -1,12 +1,12 @@
-[![Syed Wasi Shah · Creative technologist and designer in Hong Kong](art/harbour.svg)](https://wasi-shah.vercel.app/)
+<a href="https://wasi-shah.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/harbour-still.svg"><img width="100%" src="art/harbour.svg" alt="Syed Wasi Shah · Creative technologist and designer in Hong Kong"></picture></a>
 
 I’m **Syed Wasi Shah**. I edit Cantonese podcasts, photograph Hong Kong and build tools to save time in the editing room.
 
-<a href="https://github.com/sawaruto123/orbit-portfolio-template"><img width="49%" src="art/orbit.svg" alt="Orbit · Free Three.js portfolio template"></a>
-<a href="https://github.com/sawaruto123/face-overlay"><img width="49%" src="art/face.svg" alt="Face Overlay · Track expressions for OBS"></a>
+<a href="https://github.com/sawaruto123/orbit-portfolio-template"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/orbit-still.svg"><img width="49%" src="art/orbit.svg" alt="Orbit · Free Three.js portfolio template"></picture></a>
+<a href="https://github.com/sawaruto123/face-overlay"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/face-still.svg"><img width="49%" src="art/face.svg" alt="Face Overlay · Track expressions for OBS"></picture></a>
 
-<a href="https://sawaruto123.github.io/class-ledger-template/"><img width="49%" src="art/ledger.svg" alt="Class Ledger · Try the tuition tracker"></a>
-<a href="https://wasi-shah.vercel.app/work/ot-730/"><img width="49%" src="art/captions.svg" alt="OT 730 · Watch a captioned short"></a>
+<a href="https://sawaruto123.github.io/class-ledger-template/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/ledger-still.svg"><img width="49%" src="art/ledger.svg" alt="Class Ledger · Try the tuition tracker"></picture></a>
+<a href="https://wasi-shah.vercel.app/work/ot-730/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/captions-still.svg"><img width="49%" src="art/captions.svg" alt="OT 730 · Watch a captioned short"></picture></a>
 
 [Portfolio](https://wasi-shah.vercel.app/)　·　[Film & motion](https://wasi-shah.vercel.app/#studio-films)　·　[Photography](https://wasi-shah.vercel.app/#studio-photos)
 
